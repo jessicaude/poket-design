@@ -1,4 +1,8 @@
 # Poket copy standard
+- The app is "Poket", everywhere users see it: screens, emails, notifications, page titles, receipts. Never
+  "PoketWallet" or "Poket Wallet" (in any case or spacing); say "Poket", or "your wallet" for the wallet itself. The
+  domain is onepoket.com and support is support@onepoket.com; never poketwallet.com. This overrides the reference
+  prototypes, which still say "Poket Wallet" and poketwallet.com. e2e/copy-lint.spec.ts fails on either name.
 - Plain, short, sentence case, second person. No em dashes. Curly apostrophes.
 - Buttons are verbs, with the amount when money moves ("Send ₦5,000.00", "Request recall").
 - No subtitles that repeat the title; no descriptions of obvious fields; no filler.

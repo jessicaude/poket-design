@@ -4,7 +4,7 @@ import Link from "next/link";
 const DEMOS: { href: string; title: string; host: string; ported: boolean; flows?: string }[] = [
   { href: "/demo/ile-living", title: "Checkout", host: "Ilé Living (store)", ported: true,
     flows: "Card, naira card and bank transfer, sign-up, ID check, Poket account with refunds and disputes" },
-  { href: "/demo/wallet", title: "Wallet", host: "Poket wallet with naira", ported: true,
+  { href: "/demo/wallet", title: "Wallet", host: "Poket, with naira", ported: true,
     flows: "Deposit, Send, Convert, NGN account, activity and receipts, statements, settings" },
   { href: "#", title: "Payout: Get paid", host: "Gigsy", ported: false },
   { href: "#", title: "Wallets widget on a merchant page", host: "Esusu Circle", ported: false },

@@ -1,7 +1,7 @@
 /**
  * WGT-12, disputes: the reference's dispute content, shared by the wallet (tDispute in reference/poket-unified.html)
- * and Checkout's Poket account (SCREENS['dispute'] in reference/poket-widgets.html, "the same stages as the unified
- * Poket wallet"). A payment to a store can be disputed up to DISPUTE_DAYS after it was made; deposits, top-ups,
+ * and Checkout's Poket account (SCREENS['dispute'] in reference/poket-widgets.html, with the same stages as the
+ * wallet's). A payment to a store can be disputed up to DISPUTE_DAYS after it was made; deposits, top-ups,
  * refunds, sends and conversions can't.
  */
 import { useAccount, type DisputeOutcome, type Payment } from "@/store/account";

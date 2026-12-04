@@ -50,7 +50,7 @@ test("Tier 1: choose, enter an ID, three mismatches lock the step", async ({ pag
   await go.click();
   await expect(title(page)).toHaveText("We couldn’t confirm your ID");
   await expect(body.locator(".step-sub")).toHaveText("You’ve used all 3 attempts. Contact support to continue. You can still add naira with a single-use account.");
-  await expect(body.locator("a.vf-support")).toHaveAttribute("href", "https://poketwallet.com/support");
+  await expect(body.locator("a.vf-support")).toHaveAttribute("href", "mailto:support@onepoket.com");
   await expect(page.locator("#ngnUseTemp")).toHaveText("Use a single-use account");
   await page.locator("#ngnUseTemp").click();
   await expect(title(page)).toHaveText("Add naira");

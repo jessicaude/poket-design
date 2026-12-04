@@ -9,7 +9,7 @@ test("home: the demos, what's ported, and the ported ones' flows", async ({ page
   await expect(row("Checkout")).toContainText("Ilé Living (store)");
   await expect(row("Checkout").locator("a")).toHaveAttribute("href", "/demo/ile-living");
   await expect(row("Checkout").locator("[data-flows]")).toHaveText("Card, naira card and bank transfer, sign-up, ID check, Poket account with refunds and disputes");
-  await expect(row("Wallet")).toContainText("Poket wallet with naira");
+  await expect(row("Wallet")).toContainText("Poket, with naira");
   await expect(row("Wallet").locator("a")).toHaveAttribute("href", "/demo/wallet");
   await expect(row("Wallet").locator("[data-flows]")).toHaveText("Deposit, Send, Convert, NGN account, activity and receipts, statements, settings");
   for (const [title, host] of [["Payout: Get paid", "Gigsy"], ["Wallets widget on a merchant page", "Esusu Circle"], ["Conversion widget", "NairaBridge"]]) {

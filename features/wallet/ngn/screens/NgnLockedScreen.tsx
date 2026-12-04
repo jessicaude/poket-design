@@ -15,7 +15,7 @@ export function NgnLockedScreen() {
         <div className="step-title">We couldn&rsquo;t confirm your ID</div>
         <p className="step-sub">You&rsquo;ve used all {NGN_MAX_ATTEMPTS} attempts. Contact support to continue. You can still add naira with a single-use account.</p>
       </div>
-      <a className="btn-secondary vf-support" href="https://poketwallet.com/support" target="_blank" rel="noopener">Contact support</a>
+      <a className="btn-secondary vf-support" href="mailto:support@onepoket.com">Contact support</a>
       <div style={{ textAlign: "center", marginTop: "12px" }}>
         <button type="button" className="btn-ghost" id="ngnUseTemp" onClick={() => go("tempAmount")}>Use a single-use account</button>
       </div>

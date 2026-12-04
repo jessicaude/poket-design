@@ -49,6 +49,12 @@ test("Deposit NGN: the bank row says so when the dedicated NGN account is ready"
   await expect(page.locator("#panelBody .select-row")).toHaveCount(2);
 });
 
+test("the wallet's logo is announced as Poket", async ({ page }) => {
+  await page.goto("/demo/wallet");
+  await expect(page.locator("#walletHost .panel-brand svg")).toHaveAttribute("aria-label", "Poket");
+  await expect(page.getByRole("img", { name: "Poket", exact: true }).first()).toBeVisible();
+});
+
 test("wallet styles stay inside the shadow root", async ({ page }) => {
   await page.goto("/demo/wallet");
   await expect(page.locator("#tabHome")).toBeVisible();
